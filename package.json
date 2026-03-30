@@ -1,0 +1,15 @@
+{
+  "name": "the-white-ashlands",
+  "version": "0.1.0",
+  "description": "A 3D immersive minimalist desktop launcher",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0"
+  }
+}
